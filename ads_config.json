@@ -3,7 +3,7 @@
     "enabled": true,
     "game_id": "5953257",
     "placement_id": "Interstitial_Android",
-    "interval_episodes": 5,
+    "interval_episodes": 10,
     "min_watch_seconds": 4
   },
   "affiliate": {
