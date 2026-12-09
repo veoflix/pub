@@ -7,7 +7,7 @@
     "min_watch_seconds": 4
   },
   "affiliate": {
-    "enabled": true,
+    "enabled": false,
     "interval_episodes": 15,
     "links": [
       "https://s.shopee.ph/9V2LxHwLdQ"
