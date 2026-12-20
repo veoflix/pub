@@ -6,8 +6,8 @@
     "interval_episodes": 10
   },
   "affiliate": {
-    "enabled": false,
-    "interval_episodes": 15,
+    "enabled": true,
+    "interval_episodes": 10,
     "links": [
       "https://s.shopee.ph/9V2LxHwLdQ"
     ],
