@@ -1,10 +1,10 @@
 {
-  "version": "2.2.3",
-  "version_code": 43,
+  "version": "2.2.4",
+  "version_code": 44,
   "force_update": true,
-  "min_version_code": 43,
+  "min_version_code": 44,
   "force_download": true,
-  "apk_url": "https://freeshortdrama.app/apk/ShortDrama-v2.2.3.apk",
+  "apk_url": "https://play.google.com/store/apps/details?id=com.limedrama",
   "whats_new": [
                 "Fixed content error.",
   ]
