@@ -1,8 +1,8 @@
 {
-  "version": "2.2.4",
-  "version_code": 44,
+  "version": "2.2.3",
+  "version_code": 43,
   "force_update": true,
-  "min_version_code": 44,
+  "min_version_code": 43,
   "force_download": true,
   "apk_url": "https://play.google.com/store/apps/details?id=com.limedrama",
   "whats_new": [
