@@ -17,7 +17,7 @@
   },
   "rewarded_download": {
     "enabled": true,
-    "interval_episodes": 5,
+    "interval_episodes": 4,
     "format": "rewarded_interstitial",
     "unit_id": "ca-app-pub-9868073814793133/1393884707"
   }
