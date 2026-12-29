@@ -10,15 +10,14 @@
     },
     "unity": {
       "enabled": false,
-      "game_id": "YOUR_UNITY_GAME_ID",
+      "game_id": "",
       "placement_id": "Interstitial_Android",
       "test_mode": false
     }
   },
-    "rewarded_download": {
+  "rewarded_download": {
     "enabled": true,
     "interval_episodes": 5,
-    "unit_id": "ca-app-pub-9868073814793133/3840777230"
+    "unit_id": "ca-app-pub-9868073814793133/1393884707"
   }
-  
 }
